@@ -1,27 +1,75 @@
-# Personal Portfolio Website
+# Nuxt Minimal Starter
 
-My personal portfolio website, built to showcase my background, technical skills, projects, education, and experience.
+Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
-## 🌐 Live Website
+## Setup
 
-[Visit My Portfolio](https://wkinc.github.io/portfolio/)
+Make sure to install dependencies:
 
-## 🛠️ Technologies Used
+```bash
+# npm
+npm install
 
-- HTML
-- CSS
-- JavaScript
+# pnpm
+pnpm install
 
-## 📂 Website Sections
+# yarn
+yarn install
 
-- **Home** – Introduction and featured projects.
-- **About** – Education, experience, achievements, and interests.
-- **Projects** – Personal and academic projects.
-- **Contact** – GitHub, LinkedIn, and email links.
+# bun
+bun install
+```
 
-## ✨ Features
+## Development Server
 
-- Responsive layout for desktop and mobile.
-- Light and dark themes.
-- Project showcase.
-- Simple navigation.
+Start the development server on `http://localhost:3000`:
+
+```bash
+# npm
+npm run dev
+
+# pnpm
+pnpm dev
+
+# yarn
+yarn dev
+
+# bun
+bun run dev
+```
+
+## Production
+
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm build
+
+# yarn
+yarn build
+
+# bun
+bun run build
+```
+
+Locally preview production build:
+
+```bash
+# npm
+npm run preview
+
+# pnpm
+pnpm preview
+
+# yarn
+yarn preview
+
+# bun
+bun run preview
+```
+
+Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
